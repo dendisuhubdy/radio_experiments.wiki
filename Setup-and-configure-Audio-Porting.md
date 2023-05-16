@@ -10,7 +10,8 @@ sink_properties=device.description=Bladerf_RX
 3. restart the pulseaudio : ```pulseaudio -k && pulseaudio --start```
 4. check the audio sink has been created : ```pactl list sinks```
 5. if we got the output like bellow : 
-```Sink #2
+```
+Sink #2
         State: SUSPENDED
         Name: Bladerf_TX
         Description: Bladerf_TX
