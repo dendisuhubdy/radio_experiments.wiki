@@ -1,8 +1,8 @@
 # Setup and configure Audio Porting
 By default, Python AMODEM work based on AUDIO. so, we need to build virtual audio to avoid feedback loop collision audio which results in damage to the package.
 
-1. open file config pulse audio using: ```sudo nano /etc/pulse/default.pa```
-2. at the bottom of file append this line: 
+1. install dependencies pulse audio control and audioporting using: ```sudo apt-get install pavucontrol portaudio19-dev```
+2. open file config pulse audio using: ```sudo nano /etc/pulse/default.pa```, at the bottom of file append this line: 
 ```load-module module-null-sink sink_name=Bladerf_TX sink_properties=device.description=Bladerf_TX 
 load-module module-null-sink sink_name=Bladerf_RX
 sink_properties=device.description=Bladerf_RX
