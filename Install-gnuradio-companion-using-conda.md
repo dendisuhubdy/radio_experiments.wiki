@@ -1,4 +1,4 @@
-# install gnuradio-companion using conda
+# Install gnuradio-companion using conda
 
 For the detail installation process visit [this](https://wiki.gnuradio.org/index.php/CondaInstall). But, in this page will resume all the step to install **conda** in Linux.
 
