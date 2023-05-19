@@ -4,5 +4,6 @@
 2. Setup and configure Audio Porting [link](https://github.com/dendisuhubdy/radio_experiments/wiki/Setup-and-configure-Audio-Porting)
 3. Signal Calibration [link](*)
 4. Example Communication [link](*)
+5. *optional install gnuradio-companion using conda [link](*)
 
  
