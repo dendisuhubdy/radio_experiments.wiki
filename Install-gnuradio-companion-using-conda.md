@@ -1,6 +1,6 @@
 # Install gnuradio-companion using conda
 
-For the detail installation process visit [this](https://wiki.gnuradio.org/index.php/CondaInstall). But, in this page will resume all the step to install **conda** in Linux.
+For the detail installation process visit [this](https://wiki.gnuradio.org/index.php/CondaInstall). But, in this page will resume all the step to install **gnuradio-companion** using **conda** in Linux.
 
 1. download **radioconda** using terminal by command : ```wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh```
 2. make the script executable : ```chmod +x Miniforge3-Linux-x86_64.sh && ./Miniforge3-Linux-x86_64.sh```, after installation success activate **conda** with command ```conda activate```
