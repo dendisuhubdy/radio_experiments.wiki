@@ -3,9 +3,9 @@ By default, Python AMODEM work based on AUDIO. so, we need to build virtual audi
 
 1. install dependencies pulse audio control and audioporting using: ```sudo apt-get install pavucontrol portaudio19-dev```
 2. open file config pulse audio using: ```sudo nano /etc/pulse/default.pa```, at the bottom of file append this line: 
-```load-module module-null-sink sink_name=Bladerf_TX sink_properties=device.description=Bladerf_TX 
-load-module module-null-sink sink_name=Bladerf_RX
-sink_properties=device.description=Bladerf_RX
+```
+load-module module-null-sink sink_name=Bladerf_TX sink_properties=device.description=Bladerf_TX 
+load-module module-null-sink sink_name=Bladerf_RXsink_properties=device.description=Bladerf_RX
 ```
 3. restart the pulseaudio : ```pulseaudio -k && pulseaudio --start```
 4. check the audio sink has been created : ```pactl list sinks```
